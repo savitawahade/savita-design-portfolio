@@ -395,6 +395,9 @@ em {
   aspect-ratio: 390/844;
   object-fit: contain;
 }
+.phone-shot img.app-shot {
+  aspect-ratio: 480/900;
+}
 .phone-shot.second {
   margin-top: 26px;
 }

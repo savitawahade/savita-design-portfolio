@@ -18,58 +18,104 @@
       "title": "KeyLog — A Key to Everyday Ease",
       "category": "Interaction",
       "description": "KeyLog (first called KeyMitra) is a team project supporting roadside keymakers with digital customer and key records. As the UI/UX and app designer, I translated field observations into user flows, wireframes, and interface designs. Research highlighted compact workspaces, hard-to-access tools and key blanks, repetitive searching, and manual customer records. The prototype was tested with keymakers, and their feedback informed refinements. The concept also supports key-blank inventory; faster retrieval and less paper are intended benefits, not measured outcomes.",
-      "image": "keymitra-preview.jpg",
+      "image": "keylog-preview.jpg",
       "images": [
-        "assets/keymitra-welcome-full.png",
-        "assets/keymitra-signin-full.png",
+        "assets/keylog-language.png",
+        "assets/keylog-number.png",
+        "assets/keylog-code.png",
+        "assets/keylog-licence.png",
+        "assets/keylog-terms.png",
         "assets/keymitra-home-full.png",
         "assets/keymitra-records-full.png",
         "assets/keymitra-payments-full.png",
         "assets/keymitra-profile-full.png",
         "assets/keymitra-settings-full.png"
       ],
-      "url": "https://pixel-perfect-display-5805.lovable.app/",
+      "url": "https://savitawahade.github.io/",
+      "linkLabel": "Try the KeyLog app ↗",
       "caseStudy": "keylog.html",
-      "summary": "UI/UX and app design for roadside keymakers. I translated field research into user flows, wireframes, and interfaces for customer and key records. Tested with keymakers; their feedback informed refinements. The screens here are from the first version, when the app was called KeyMitra.",
+      "summary": "UI/UX and app design for roadside keymakers. I translated field research into user flows, wireframes, and interfaces for customer and key records. Tested with keymakers; their feedback informed refinements. The first five screens are from the KeyLog web app. The rest are from the first version, when it was called KeyMitra.",
       "imageDescriptions": [
-        "Welcome screen from the first version, when the app was called KeyMitra",
-        "Google and email sign-in options",
-        "Dashboard with search, New Record, Scan Key, Voice Note, Key Blank Company and recent records",
-        "Customer records with search, categories and New button",
-        "Paid and unpaid customer payment entries",
-        "Keymaker profile with record counts and settings",
-        "Language, backup, notifications, offline storage, privacy and support settings"
+        "KeyLog start screen with the logo, the line Every keymaker's digital helper, and English, Hindi and Marathi choices",
+        "KeyLog sign-in screen asking for a mobile number with the +91 code",
+        "KeyLog screen for entering the 6-digit code",
+        "KeyLog screen for verifying the shop licence with a photo or a licence number",
+        "KeyLog terms and conditions in short numbered points with a Listen button",
+        "First version: dashboard with search, New Record, Scan Key, Voice Note, Key Blank Company and recent records",
+        "First version: customer records with search, categories and New button",
+        "First version: paid and unpaid customer payment entries",
+        "First version: keymaker profile with record counts and settings",
+        "First version: language, backup, notifications, offline storage, privacy and support settings"
       ],
       "screens": [
         {
           "type": "screen",
-          "label": "Welcome",
-          "src": "assets/keymitra-welcome-full.png",
+          "label": "Language",
+          "src": "assets/keylog-language.png",
           "x": 0,
           "y": 0,
-          "width": 738,
-          "height": 1600,
-          "sourceWidth": 738,
-          "sourceHeight": 1600,
-          "alt": "Welcome screen from the first version, when the app was called KeyMitra, with a bilingual Enter button",
-          "explanation": "The opening screen from the first version, still showing the old name KeyMitra. It has a key-cutting symbol and one Enter button labelled in English and Hindi."
+          "width": 480,
+          "height": 900,
+          "sourceWidth": 480,
+          "sourceHeight": 900,
+          "alt": "KeyLog start screen with the logo, the line Every keymaker's digital helper, and English, Hindi and Marathi choices",
+          "explanation": "The app opens on a language choice: English, Hindi or Marathi, with a speaker icon so the screen can be read out loud."
         },
         {
           "type": "screen",
-          "label": "Sign in",
-          "src": "assets/keymitra-signin-full.png",
+          "label": "Mobile number",
+          "src": "assets/keylog-number.png",
           "x": 0,
           "y": 0,
-          "width": 738,
-          "height": 1600,
-          "sourceWidth": 738,
-          "sourceHeight": 1600,
-          "alt": "Google and email sign-in options",
-          "explanation": "Google sign-in and email/password options sit together, with account creation and a privacy link below."
+          "width": 480,
+          "height": 900,
+          "sourceWidth": 480,
+          "sourceHeight": 900,
+          "alt": "KeyLog sign-in screen asking for a mobile number with the +91 code",
+          "explanation": "Sign-in is a mobile number and a 6-digit code, with a note that records stay on the phone."
         },
         {
           "type": "screen",
-          "label": "Home",
+          "label": "Code",
+          "src": "assets/keylog-code.png",
+          "x": 0,
+          "y": 0,
+          "width": 480,
+          "height": 900,
+          "sourceWidth": 480,
+          "sourceHeight": 900,
+          "alt": "KeyLog screen for entering the 6-digit code",
+          "explanation": "The code screen. In this test version any 6 numbers work."
+        },
+        {
+          "type": "screen",
+          "label": "Shop licence",
+          "src": "assets/keylog-licence.png",
+          "x": 0,
+          "y": 0,
+          "width": 480,
+          "height": 900,
+          "sourceWidth": 480,
+          "sourceHeight": 900,
+          "alt": "KeyLog screen for verifying the shop licence with a photo or a licence number",
+          "explanation": "Keymakers add their shop name and a photo or number of their Shop Act, Gumasta or Udyam licence before the account opens."
+        },
+        {
+          "type": "screen",
+          "label": "Terms",
+          "src": "assets/keylog-terms.png",
+          "x": 0,
+          "y": 0,
+          "width": 480,
+          "height": 900,
+          "sourceWidth": 480,
+          "sourceHeight": 900,
+          "alt": "KeyLog terms and conditions in short numbered points with a Listen button",
+          "explanation": "The terms are written as short numbered points, and the Listen button reads them out."
+        },
+        {
+          "type": "screen",
+          "label": "Home (first version)",
           "src": "assets/keymitra-home-full.png",
           "x": 0,
           "y": 0,
@@ -77,12 +123,12 @@
           "height": 1600,
           "sourceWidth": 738,
           "sourceHeight": 1600,
-          "alt": "Dashboard with search, New Record, Scan Key, Voice Note, Key Blank Company and recent records",
+          "alt": "First version: dashboard with search, New Record, Scan Key, Voice Note, Key Blank Company and recent records",
           "explanation": "Four large shortcuts bring New Record, Scan Key, Voice Note and Key Blank Company together. Search and recent records help keymakers return to customer information."
         },
         {
           "type": "screen",
-          "label": "Records",
+          "label": "Records (first version)",
           "src": "assets/keymitra-records-full.png",
           "x": 0,
           "y": 0,
@@ -90,12 +136,12 @@
           "height": 1600,
           "sourceWidth": 738,
           "sourceHeight": 1600,
-          "alt": "Customer records with search, categories and New button",
+          "alt": "First version: customer records with search, categories and New button",
           "explanation": "A search field and key-type filters organise customer records. The blue New button gives adding a record a clear place on the screen."
         },
         {
           "type": "screen",
-          "label": "Payments",
+          "label": "Payments (first version)",
           "src": "assets/keymitra-payments-full.png",
           "x": 0,
           "y": 0,
@@ -103,12 +149,12 @@
           "height": 1600,
           "sourceWidth": 738,
           "sourceHeight": 1600,
-          "alt": "Paid and unpaid customer payment entries",
+          "alt": "First version: paid and unpaid customer payment entries",
           "explanation": "Unpaid and Paid tabs separate payment status. Each visible entry pairs a customer name with a date and an unpaid label."
         },
         {
           "type": "screen",
-          "label": "Profile",
+          "label": "Profile (first version)",
           "src": "assets/keymitra-profile-full.png",
           "x": 0,
           "y": 0,
@@ -116,12 +162,12 @@
           "height": 1600,
           "sourceWidth": 738,
           "sourceHeight": 1600,
-          "alt": "Keymaker profile with record counts and settings",
+          "alt": "First version: keymaker profile with record counts and settings",
           "explanation": "The keymaker’s identity and record counts come first, followed by profile editing, language choices and backup settings."
         },
         {
           "type": "screen",
-          "label": "Settings",
+          "label": "Settings (first version)",
           "src": "assets/keymitra-settings-full.png",
           "x": 0,
           "y": 0,
@@ -129,7 +175,7 @@
           "height": 1600,
           "sourceWidth": 738,
           "sourceHeight": 1600,
-          "alt": "Language, backup, notifications, offline storage, privacy and support settings",
+          "alt": "First version: language, backup, notifications, offline storage, privacy and support settings",
           "explanation": "The remaining settings show sound, notifications, offline storage, privacy and support, followed by Sign Out."
         }
       ]
@@ -277,5 +323,5 @@
       "caseStudy": "tomorrow-in-motion.html"
     }
   ],
-  "revision": 20
+  "revision": 21
 }
