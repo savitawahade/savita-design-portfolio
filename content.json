@@ -15,9 +15,9 @@
       "caseStudy": "stories-between-the-letters.html"
     },
     {
-      "title": "KeyMitra — A Key to Everyday Ease",
+      "title": "KeyLog — A Key to Everyday Ease",
       "category": "Interaction",
-      "description": "KeyMitra is a team project supporting roadside keymakers with digital customer and key records. As the UI/UX and app designer, I translated field observations into user flows, wireframes, and interface designs. Research highlighted compact workspaces, hard-to-access tools and key blanks, repetitive searching, and manual customer records. The prototype was tested with keymakers, and their feedback informed refinements. The concept also supports key-blank inventory; faster retrieval and less paper are intended benefits, not measured outcomes.",
+      "description": "KeyLog (first called KeyMitra) is a team project supporting roadside keymakers with digital customer and key records. As the UI/UX and app designer, I translated field observations into user flows, wireframes, and interface designs. Research highlighted compact workspaces, hard-to-access tools and key blanks, repetitive searching, and manual customer records. The prototype was tested with keymakers, and their feedback informed refinements. The concept also supports key-blank inventory; faster retrieval and less paper are intended benefits, not measured outcomes.",
       "image": "keymitra-preview.jpg",
       "images": [
         "assets/keymitra-welcome-full.png",
@@ -29,10 +29,10 @@
         "assets/keymitra-settings-full.png"
       ],
       "url": "https://pixel-perfect-display-5805.lovable.app/",
-      "caseStudy": "keymitra.html",
-      "summary": "UI/UX and app design for roadside keymakers. I translated field research into user flows, wireframes, and interfaces for customer and key records. Tested with keymakers; their feedback informed refinements.",
+      "caseStudy": "keylog.html",
+      "summary": "UI/UX and app design for roadside keymakers. I translated field research into user flows, wireframes, and interfaces for customer and key records. Tested with keymakers; their feedback informed refinements. The screens here are from the first version, when the app was called KeyMitra.",
       "imageDescriptions": [
-        "KeyMitra welcome screen with bilingual Enter button",
+        "Welcome screen from the first version, when the app was called KeyMitra",
         "Google and email sign-in options",
         "Dashboard with search, New Record, Scan Key, Voice Note, Key Blank Company and recent records",
         "Customer records with search, categories and New button",
@@ -51,8 +51,8 @@
           "height": 1600,
           "sourceWidth": 738,
           "sourceHeight": 1600,
-          "alt": "KeyMitra welcome screen with bilingual Enter button",
-          "explanation": "The opening screen introduces KeyMitra with its key-cutting symbol and a single Enter button labelled in English and Hindi."
+          "alt": "Welcome screen from the first version, when the app was called KeyMitra, with a bilingual Enter button",
+          "explanation": "The opening screen from the first version, still showing the old name KeyMitra. It has a key-cutting symbol and one Enter button labelled in English and Hindi."
         },
         {
           "type": "screen",
@@ -277,5 +277,5 @@
       "caseStudy": "tomorrow-in-motion.html"
     }
   ],
-  "revision": 19
+  "revision": 20
 }

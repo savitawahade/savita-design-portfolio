@@ -164,6 +164,8 @@ $('#previous').onclick = () => moveGallery(-1);
 $('#next').onclick = () => moveGallery(1);
 gallery.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') moveGallery(-1); if (e.key === 'ArrowRight') moveGallery(1); });
 
+// The editor only saves in the visitor's own browser, so it is shown only with ?edit in the address.
+if (new URLSearchParams(location.search).has('edit')) $('#personalize').hidden = false;
 $('#personalize').onclick = () => {
   $('#linkedin-input').value = content.linkedin || ''; $('#save-status').textContent = '';
   const projects = $('#edit-projects'); projects.replaceChildren();

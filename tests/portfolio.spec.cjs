@@ -72,7 +72,7 @@ const server = http.createServer((req, res) => {
     });
     for (const file of [
       "index.html",
-      "keymitra.html",
+      "keylog.html",
       "stories-between-the-letters.html",
       "dear-zindagi.html",
       "tomorrow-in-motion.html",
@@ -171,8 +171,8 @@ const server = http.createServer((req, res) => {
       await page.locator("#lofi-toggle").getAttribute("aria-pressed"),
       "false",
     );
-    await page.locator('a[href="keymitra.html"]').first().click();
-    assert.match(page.url(), /keymitra\.html$/);
+    await page.locator('a[href="keylog.html"]').first().click();
+    assert.match(page.url(), /keylog\.html$/);
     assert.match(
       await page.locator("main").innerText(),
       /user flows, wireframes, and interface designs/,
