@@ -1,0 +1,34 @@
+/* Bubblegum pop colours, picked by Savi on 15 Dec 2026. Loaded after style.css. */
+html{--bg:#FFE1EA;--panel:#FFF0F4;--text:#2A1418;--muted:#5C3A40;--accent:#C8233A;--line:#2A141826}
+html body,html .work,html .about,html .contact.wrap,html .hero.wrap{background:#FFE1EA!important;color:#2A1418!important}
+html .about{background:#FFF0F4!important}
+html .contact.wrap{background:#FFD0DD!important}
+html :is(h1,h2,h3,p,li,dd,dt,summary,label,.logo,.section-label,.project-context,.bio,.footer-bottom,.footer-bottom button,.studio-ticker,.contact-layout>div,.hero-description,.hero-eyebrow,.hero-availability,.hero-resume,.research-lead,.research-body,.research-title,.toolkit h3,.toolkit-note,.work-heading p){color:inherit!important}
+html :is(.work-heading p,.project-context,.bio>p+p,.toolkit-note,.footer-bottom,.studio-ticker,.contact-layout>div,.hero-eyebrow,.hero-availability,.research-body){color:#5C3A40!important}
+html .hero:after{background:linear-gradient(90deg,rgba(255,225,234,.97) 0%,rgba(255,225,234,.82) 30%,rgba(255,225,234,0) 62%)!important}
+@media(max-width:700px){html .hero:after{background:linear-gradient(180deg,rgba(255,225,234,.95) 0%,rgba(255,225,234,.75) 40%,rgba(255,225,234,.05) 75%)!important}}
+html :is(h1 em,h2 em,.research-title em,.logo span,.accent,.work-annotation,.hero-availability span){color:#C8233A!important}
+html .work:before{background:#C8233A!important}
+html .hero .primary-button,html .resume-footer #open-resume{background:#2A1418!important;color:#FFE1EA!important;border:1px solid #2A1418!important}
+html .hero .hero-resume{background:transparent!important;color:#2A1418!important;border:1.5px solid #2A1418!important}
+html .hero .primary-button:hover,html .resume-footer #open-resume:hover{filter:brightness(1.08)}
+html .filters button{background:#FFFFFF!important;color:#2A1418!important}
+html .filters button[aria-pressed=true]{background:#2A1418!important;color:#FFE1EA!important}
+html .project .project-image:not(.phone-set){background:#FFF0F4!important;border-color:#2A141826!important}
+html .project p:not(.project-context){background:#FFFFFF!important;color:#2A1418!important}
+html .project-action{color:#2A1418!important}
+html .project .project-arrow{background:#2A1418!important;color:#FFE1EA!important;border-color:#2A1418!important}
+html .tool-chips span,html .tool-chips>.tool-adobephotoshop{background:#FFFFFF!important;border-color:#2A141826!important}
+html .note-one{background:#FFF3B0!important}html .note-two{background:#FFFFFF!important}
+html .desk-note,html .desk-note *{color:#1C1A17!important}
+html .audio-controls,html .header nav,html .header nav.open,html .hero .motion-caption{background:#FFFFFF!important;color:#2A1418!important}
+html .header nav a,html .audio-label{color:#2A1418!important}
+html .header nav a:hover,html .header nav a[aria-current],html .header nav a.active{background:#FFF0F4!important}
+html .record-disc:after{background:#C8233A!important}
+html .research-story,html .research-question{background:#FFF0F4!important}
+html .research-open,html .research-steps li:before{color:#C8233A!important;border-color:#C8233A!important}
+html .back-top{color:#2A1418!important;border-color:#2A141826!important}
+html .contact-layout a:not(.back-top){color:#2A1418!important}
+html .resume-kitten{mix-blend-mode:normal!important}
+html dialog{background:#FFE1EA!important;color:#2A1418!important}
+html .cursor-grid{mix-blend-mode:normal!important;opacity:.0!important}
