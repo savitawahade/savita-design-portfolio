@@ -32,3 +32,6 @@ html .contact-layout a:not(.back-top){color:#2A1418!important}
 html .resume-kitten{mix-blend-mode:normal!important}
 html dialog{background:#FFE1EA!important;color:#2A1418!important}
 html .cursor-grid{mix-blend-mode:normal!important;opacity:.0!important}
+/* Even inner space for the KeyLog research box, so its text no longer touches the left edge. The box keeps the width of the content column. */
+html .research-story{padding:34px 44px!important;border:1px solid #2A141822!important;border-radius:16px}
+@media(max-width:700px){html .research-story{padding:24px 20px!important;border-radius:12px}}
