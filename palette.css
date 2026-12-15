@@ -1,0 +1,110 @@
+/* Colour preview only. Not part of the live site. */
+
+html[data-palette=sun]{--bg:#FFFBF3;--panel:#FFF1E2;--text:#1C1A17;--muted:#5A5249;--accent:#D93A2B;--line:#1C1A1722}
+html[data-palette=sun] body,html[data-palette=sun] .work,html[data-palette=sun] .about,html[data-palette=sun] .contact.wrap,html[data-palette=sun] .hero.wrap{background:#FFFBF3!important;color:#1C1A17!important}
+html[data-palette=sun] .about{background:#FFF1E2!important}
+html[data-palette=sun] .contact.wrap{background:#FFF1E2!important}
+html[data-palette=sun] :is(h1,h2,h3,p,li,dd,dt,summary,label,.logo,.section-label,.project-context,.bio,.footer-bottom,.footer-bottom button,.studio-ticker,.contact-layout>div,.hero-description,.hero-eyebrow,.hero-availability,.hero-resume,.research-lead,.research-body,.research-title,.toolkit h3,.toolkit-note,.work-heading p){color:inherit!important}
+html[data-palette=sun] :is(.work-heading p,.project-context,.bio>p+p,.toolkit-note,.footer-bottom,.studio-ticker,.contact-layout>div,.hero-eyebrow,.hero-availability,.research-body){color:#5A5249!important}
+html[data-palette=sun] .hero:after{background:linear-gradient(90deg,rgba(255,251,243,.97) 0%,rgba(255,251,243,.82) 30%,rgba(255,251,243,0) 62%)!important}
+@media(max-width:700px){html[data-palette=sun] .hero:after{background:linear-gradient(180deg,rgba(255,251,243,.95) 0%,rgba(255,251,243,.75) 40%,rgba(255,251,243,.05) 75%)!important}}
+html[data-palette=sun] :is(h1 em,h2 em,.research-title em,.logo span,.accent,.work-annotation,.hero-availability span){color:#D93A2B!important}
+html[data-palette=sun] .work:before{background:#D93A2B!important}
+html[data-palette=sun] .hero .primary-button,html[data-palette=sun] .resume-footer #open-resume{background:#D93A2B!important;color:#FFFFFF!important;border:1px solid #D93A2B!important}
+html[data-palette=sun] .hero .hero-resume{background:transparent!important;color:#1C1A17!important;border:1.5px solid #1C1A17!important}
+html[data-palette=sun] .hero .primary-button:hover,html[data-palette=sun] .resume-footer #open-resume:hover{filter:brightness(1.08)}
+html[data-palette=sun] .filters button{background:#FFFFFF!important;color:#1C1A17!important}
+html[data-palette=sun] .filters button[aria-pressed=true]{background:#D93A2B!important;color:#FFFFFF!important}
+html[data-palette=sun] .project .project-image:not(.phone-set){background:#FFF1E2!important;border-color:#1C1A1722!important}
+html[data-palette=sun] .project p:not(.project-context){background:#FFFFFF!important;color:#1C1A17!important}
+html[data-palette=sun] .project-action{color:#1C1A17!important}
+html[data-palette=sun] .project .project-arrow{background:#D93A2B!important;color:#FFFFFF!important;border-color:#D93A2B!important}
+html[data-palette=sun] .tool-chips span,html[data-palette=sun] .tool-chips>.tool-adobephotoshop{background:#FFFFFF!important;border-color:#1C1A1722!important}
+html[data-palette=sun] .note-one{background:#FFE7A3!important}html[data-palette=sun] .note-two{background:#FFD3CC!important}
+html[data-palette=sun] .desk-note,html[data-palette=sun] .desk-note *{color:#1C1A17!important}
+html[data-palette=sun] .audio-controls,html[data-palette=sun] .header nav,html[data-palette=sun] .header nav.open,html[data-palette=sun] .hero .motion-caption{background:#FFFFFF!important;color:#1C1A17!important}
+html[data-palette=sun] .header nav a,html[data-palette=sun] .audio-label{color:#1C1A17!important}
+html[data-palette=sun] .header nav a:hover,html[data-palette=sun] .header nav a[aria-current],html[data-palette=sun] .header nav a.active{background:#FFF1E2!important}
+html[data-palette=sun] .record-disc:after{background:#D93A2B!important}
+html[data-palette=sun] .research-story,html[data-palette=sun] .research-question{background:#FFF1E2!important}
+html[data-palette=sun] .research-open,html[data-palette=sun] .research-steps li:before{color:#D93A2B!important;border-color:#D93A2B!important}
+html[data-palette=sun] .back-top{color:#1C1A17!important;border-color:#1C1A1722!important}
+html[data-palette=sun] .contact-layout a:not(.back-top){color:#1C1A17!important}
+html[data-palette=sun] .resume-kitten{mix-blend-mode:normal!important}
+html[data-palette=sun] dialog{background:#FFFBF3!important;color:#1C1A17!important}
+html[data-palette=sun] .cursor-grid{mix-blend-mode:normal!important;opacity:.0!important}
+
+
+html[data-palette=plum]{--bg:#26182F;--panel:#34223F;--text:#FFF6EA;--muted:#D9CBE0;--accent:#F7B554;--line:#FFF6EA26}
+html[data-palette=plum] body,html[data-palette=plum] .work,html[data-palette=plum] .about,html[data-palette=plum] .contact.wrap,html[data-palette=plum] .hero.wrap{background:#26182F!important;color:#FFF6EA!important}
+html[data-palette=plum] .about{background:#34223F!important}
+html[data-palette=plum] .contact.wrap{background:#1D1224!important}
+html[data-palette=plum] :is(h1,h2,h3,p,li,dd,dt,summary,label,.logo,.section-label,.project-context,.bio,.footer-bottom,.footer-bottom button,.studio-ticker,.contact-layout>div,.hero-description,.hero-eyebrow,.hero-availability,.hero-resume,.research-lead,.research-body,.research-title,.toolkit h3,.toolkit-note,.work-heading p){color:inherit!important}
+html[data-palette=plum] :is(.work-heading p,.project-context,.bio>p+p,.toolkit-note,.footer-bottom,.studio-ticker,.contact-layout>div,.hero-eyebrow,.hero-availability,.research-body){color:#D9CBE0!important}
+html[data-palette=plum] .hero:after{background:linear-gradient(90deg,rgba(38,24,47,.97) 0%,rgba(38,24,47,.82) 30%,rgba(38,24,47,0) 62%)!important}
+@media(max-width:700px){html[data-palette=plum] .hero:after{background:linear-gradient(180deg,rgba(38,24,47,.95) 0%,rgba(38,24,47,.75) 40%,rgba(38,24,47,.05) 75%)!important}}
+html[data-palette=plum] :is(h1 em,h2 em,.research-title em,.logo span,.accent,.work-annotation,.hero-availability span){color:#F7B554!important}
+html[data-palette=plum] .work:before{background:#F7B554!important}
+html[data-palette=plum] .hero .primary-button,html[data-palette=plum] .resume-footer #open-resume{background:#F7B554!important;color:#26182F!important;border:1px solid #F7B554!important}
+html[data-palette=plum] .hero .hero-resume{background:transparent!important;color:#FFF6EA!important;border:1.5px solid #FFF6EA!important}
+html[data-palette=plum] .hero .primary-button:hover,html[data-palette=plum] .resume-footer #open-resume:hover{filter:brightness(1.08)}
+html[data-palette=plum] .filters button{background:#3D2A49!important;color:#FFF6EA!important}
+html[data-palette=plum] .filters button[aria-pressed=true]{background:#F7B554!important;color:#26182F!important}
+html[data-palette=plum] .project .project-image:not(.phone-set){background:#34223F!important;border-color:#FFF6EA26!important}
+html[data-palette=plum] .project p:not(.project-context){background:#3D2A49!important;color:#FFF6EA!important}
+html[data-palette=plum] .project-action{color:#FFF6EA!important}
+html[data-palette=plum] .project .project-arrow{background:#F7B554!important;color:#26182F!important;border-color:#F7B554!important}
+html[data-palette=plum] .tool-chips span,html[data-palette=plum] .tool-chips>.tool-adobephotoshop{background:#3D2A49!important;border-color:#FFF6EA26!important}
+html[data-palette=plum] .note-one{background:#F7B554!important}html[data-palette=plum] .note-two{background:#F2C6D6!important}
+html[data-palette=plum] .desk-note,html[data-palette=plum] .desk-note *{color:#1C1A17!important}
+html[data-palette=plum] .audio-controls,html[data-palette=plum] .header nav,html[data-palette=plum] .header nav.open,html[data-palette=plum] .hero .motion-caption{background:#3D2A49!important;color:#FFF6EA!important}
+html[data-palette=plum] .header nav a,html[data-palette=plum] .audio-label{color:#FFF6EA!important}
+html[data-palette=plum] .header nav a:hover,html[data-palette=plum] .header nav a[aria-current],html[data-palette=plum] .header nav a.active{background:#34223F!important}
+html[data-palette=plum] .record-disc:after{background:#F7B554!important}
+html[data-palette=plum] .research-story,html[data-palette=plum] .research-question{background:#34223F!important}
+html[data-palette=plum] .research-open,html[data-palette=plum] .research-steps li:before{color:#F7B554!important;border-color:#F7B554!important}
+html[data-palette=plum] .back-top{color:#FFF6EA!important;border-color:#FFF6EA26!important}
+html[data-palette=plum] .contact-layout a:not(.back-top){color:#FFF6EA!important}
+html[data-palette=plum] .resume-kitten{mix-blend-mode:normal!important}
+html[data-palette=plum] dialog{background:#26182F!important;color:#FFF6EA!important}
+html[data-palette=plum] .cursor-grid{mix-blend-mode:normal!important;opacity:.0!important}
+
+
+html[data-palette=pink]{--bg:#FFE1EA;--panel:#FFF0F4;--text:#2A1418;--muted:#5C3A40;--accent:#C8233A;--line:#2A141826}
+html[data-palette=pink] body,html[data-palette=pink] .work,html[data-palette=pink] .about,html[data-palette=pink] .contact.wrap,html[data-palette=pink] .hero.wrap{background:#FFE1EA!important;color:#2A1418!important}
+html[data-palette=pink] .about{background:#FFF0F4!important}
+html[data-palette=pink] .contact.wrap{background:#FFD0DD!important}
+html[data-palette=pink] :is(h1,h2,h3,p,li,dd,dt,summary,label,.logo,.section-label,.project-context,.bio,.footer-bottom,.footer-bottom button,.studio-ticker,.contact-layout>div,.hero-description,.hero-eyebrow,.hero-availability,.hero-resume,.research-lead,.research-body,.research-title,.toolkit h3,.toolkit-note,.work-heading p){color:inherit!important}
+html[data-palette=pink] :is(.work-heading p,.project-context,.bio>p+p,.toolkit-note,.footer-bottom,.studio-ticker,.contact-layout>div,.hero-eyebrow,.hero-availability,.research-body){color:#5C3A40!important}
+html[data-palette=pink] .hero:after{background:linear-gradient(90deg,rgba(255,225,234,.97) 0%,rgba(255,225,234,.82) 30%,rgba(255,225,234,0) 62%)!important}
+@media(max-width:700px){html[data-palette=pink] .hero:after{background:linear-gradient(180deg,rgba(255,225,234,.95) 0%,rgba(255,225,234,.75) 40%,rgba(255,225,234,.05) 75%)!important}}
+html[data-palette=pink] :is(h1 em,h2 em,.research-title em,.logo span,.accent,.work-annotation,.hero-availability span){color:#C8233A!important}
+html[data-palette=pink] .work:before{background:#C8233A!important}
+html[data-palette=pink] .hero .primary-button,html[data-palette=pink] .resume-footer #open-resume{background:#2A1418!important;color:#FFE1EA!important;border:1px solid #2A1418!important}
+html[data-palette=pink] .hero .hero-resume{background:transparent!important;color:#2A1418!important;border:1.5px solid #2A1418!important}
+html[data-palette=pink] .hero .primary-button:hover,html[data-palette=pink] .resume-footer #open-resume:hover{filter:brightness(1.08)}
+html[data-palette=pink] .filters button{background:#FFFFFF!important;color:#2A1418!important}
+html[data-palette=pink] .filters button[aria-pressed=true]{background:#2A1418!important;color:#FFE1EA!important}
+html[data-palette=pink] .project .project-image:not(.phone-set){background:#FFF0F4!important;border-color:#2A141826!important}
+html[data-palette=pink] .project p:not(.project-context){background:#FFFFFF!important;color:#2A1418!important}
+html[data-palette=pink] .project-action{color:#2A1418!important}
+html[data-palette=pink] .project .project-arrow{background:#2A1418!important;color:#FFE1EA!important;border-color:#2A1418!important}
+html[data-palette=pink] .tool-chips span,html[data-palette=pink] .tool-chips>.tool-adobephotoshop{background:#FFFFFF!important;border-color:#2A141826!important}
+html[data-palette=pink] .note-one{background:#FFF3B0!important}html[data-palette=pink] .note-two{background:#FFFFFF!important}
+html[data-palette=pink] .desk-note,html[data-palette=pink] .desk-note *{color:#1C1A17!important}
+html[data-palette=pink] .audio-controls,html[data-palette=pink] .header nav,html[data-palette=pink] .header nav.open,html[data-palette=pink] .hero .motion-caption{background:#FFFFFF!important;color:#2A1418!important}
+html[data-palette=pink] .header nav a,html[data-palette=pink] .audio-label{color:#2A1418!important}
+html[data-palette=pink] .header nav a:hover,html[data-palette=pink] .header nav a[aria-current],html[data-palette=pink] .header nav a.active{background:#FFF0F4!important}
+html[data-palette=pink] .record-disc:after{background:#C8233A!important}
+html[data-palette=pink] .research-story,html[data-palette=pink] .research-question{background:#FFF0F4!important}
+html[data-palette=pink] .research-open,html[data-palette=pink] .research-steps li:before{color:#C8233A!important;border-color:#C8233A!important}
+html[data-palette=pink] .back-top{color:#2A1418!important;border-color:#2A141826!important}
+html[data-palette=pink] .contact-layout a:not(.back-top){color:#2A1418!important}
+html[data-palette=pink] .resume-kitten{mix-blend-mode:normal!important}
+html[data-palette=pink] dialog{background:#FFE1EA!important;color:#2A1418!important}
+html[data-palette=pink] .cursor-grid{mix-blend-mode:normal!important;opacity:.0!important}
+
+
+.palette-switch{position:fixed;left:50%;top:12px;transform:translateX(-50%);z-index:9999;display:flex;gap:6px;padding:6px;border-radius:999px;background:#ffffffee;box-shadow:0 6px 20px #0003;font:600 13px Manrope,Arial,sans-serif;max-width:calc(100vw - 16px);overflow-x:auto}
+.palette-switch button{border:0;border-radius:999px;padding:10px 14px;min-height:40px;background:transparent;color:#1c1a17;white-space:nowrap;cursor:pointer}
+.palette-switch button[aria-pressed=true]{background:#1c1a17;color:#fff}
