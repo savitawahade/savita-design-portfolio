@@ -1,3 +1,3 @@
-/* Bubblegum pop for the project pages, so they match the home page */
-:root{--gold:#FF6FA3;--gold-soft:#FFE1EA;--blue:#C8233A;--blue-soft:#FFF0F4;--paper:#FFF7F9;--ink:#2A1418;--line:#2A141826;--muted:#6B4A52}
-::selection{background:#FF6FA3;color:#2A1418}
+/* Soft Bubblegum pop for the project pages: calm neutral space, pink only as accents */
+:root{--gold:#F4A6C0;--gold-soft:#FFF1F5;--blue:#B8456A;--blue-soft:#FBF3F6;--paper:#FFFCFC;--ink:#2A1418;--line:#EBDDE2;--muted:#6B5A60}
+::selection{background:#FFD6E3;color:#2A1418}
