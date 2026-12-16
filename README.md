@@ -5,7 +5,8 @@ Static GitHub Pages portfolio for multidisciplinary design internships. Open `in
 ## Pages
 
 - `index.html`: introduction, filters, selected work, about and contact.
-- `keymitra.html`: research, individual UI/UX contribution, concept, qualitative testing and intended impact.
+- `keylog.html`: KeyLog (first called KeyMitra) research, individual UI/UX contribution, concept, qualitative testing and intended impact.
+- `keymitra.html`: short redirect to `keylog.html` so old links still work.
 - `stories-between-the-letters.html`: complete poster compositions and visual rationale.
 - `dear-zindagi.html`: student-shot introduction, teacher’s brief, film inspiration and visual description.
 - `tomorrow-in-motion.html`: portrait motion study, source context and readable visual summary.
@@ -33,7 +34,7 @@ To use an already installed browser, set `TEST_BROWSER_PATH` to its executable p
 
 ## Content evidence
 
-KeyMitra’s research findings, two How Might We questions, UI/UX role and qualitative usability testing were supplied by Savita. Numerical outcomes, testing participant counts and specific before/after revisions were not supplied; intended benefits are labelled as goals. The prototype’s public welcome/sign-in screens were captured on 10 October 2026. Its authenticated record and inventory screens require an approved walkthrough or exports to illustrate.
+KeyLog’s (first called KeyMitra) research findings, two How Might We questions, UI/UX role and qualitative usability testing were supplied by Savita. Numerical outcomes, testing participant counts and specific before/after revisions were not supplied; intended benefits are labelled as goals. The prototype’s public welcome/sign-in screens were captured on 10 October 2026. Its authenticated record and inventory screens require an approved walkthrough or exports to illustrate.
 
 Savita confirmed Dear Zindagi was filmed for an assignment to shoot an introduction for a favourite movie. The film’s influence is credited as inspiration. Tomorrow’s export displays `apswrites` and `imaginary_doodle_`; original-generation/editing attribution remains to be confirmed. Both motion pages include visual text alternatives; verified dialogue/soundtrack transcripts are still needed for complete audio captions. The description track is labelled as visual descriptions, not as verified audio captions.
 

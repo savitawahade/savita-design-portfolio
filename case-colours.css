@@ -1,0 +1,6 @@
+/* Soft Bubblegum pop for the project pages: calm neutral space, pink only as accents */
+:root{--gold:#F4A6C0;--gold-soft:#FFF1F5;--blue:#B8456A;--blue-soft:#FBF3F6;--paper:#FFFCFC;--ink:#2A1418;--line:#EBDDE2;--muted:#6B5A60}
+::selection{background:#FFD6E3;color:#2A1418}
+/* KeyLog page: app screens sit on a soft pink-white card */
+.case-hero-media:has(.app-shot){background:#FFF5F8;border:1px solid #EBDDE2;box-shadow:0 10px 30px #2A14180D}
+.case-hero-media:has(.app-shot) .phone-shot{background:#FFFFFF}

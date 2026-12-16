@@ -386,11 +386,11 @@ document.addEventListener("visibilitychange", () => {
       p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=12*dt;
       const fade=p.life/p.max;
       const alpha=fade*.95*(.8+.2*Math.sin(p.life*24+p.phase));
-      ctx.fillStyle=`rgba(174,117,20,${alpha})`;
+      ctx.fillStyle=`rgba(224,69,123,${alpha})`;
       ctx.beginPath();ctx.arc(p.x,p.y,p.size*fade,0,Math.PI*2);ctx.fill();
       if(p.star){
         const size=p.size*3*fade;
-        ctx.strokeStyle=`rgba(207,143,29,${alpha})`;ctx.lineWidth=1.2;
+        ctx.strokeStyle=`rgba(255,111,163,${alpha})`;ctx.lineWidth=1.2;
         ctx.beginPath();ctx.moveTo(p.x-size,p.y);ctx.lineTo(p.x+size,p.y);
         ctx.moveTo(p.x,p.y-size);ctx.lineTo(p.x,p.y+size);ctx.stroke();
       }
