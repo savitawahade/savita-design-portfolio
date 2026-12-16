@@ -60,34 +60,10 @@ html .project:nth-child(even):hover .project-image{transform:translate(-3px,-5px
 html ::selection{background:#FF6FA3;color:#2A1418}
 @media(max-width:700px){html .work-heading h2:after{right:-30px;top:-14px;width:26px;height:26px}}
 @media(prefers-reduced-motion:reduce){html .work-heading h2:after,html .work-heading:hover h2:after{transition:none;transform:rotate(12deg)}html .project:hover .project-image,html .project:nth-child(even):hover .project-image{transform:none!important}}
-/* Bolder pass, 16 Dec */
-.scribble-strip{display:none}
-html .scribble-strip{display:block;overflow:hidden;background:#2A1418;color:#FFE1EA;transform:rotate(-1.5deg);margin:10px -10px 40px;padding:14px 0;border-block:2px solid #FF6FA3}
-html .scribble-track{display:flex;width:max-content;animation:scribble-roll 28s linear infinite}
-html .scribble-track span{font:italic 600 clamp(20px,2.6vw,34px)/1 Georgia,serif;letter-spacing:.02em;white-space:pre;padding-right:.4em}
-@keyframes scribble-roll{to{transform:translateX(-50%)}}
+/* Bolder pass, toned down 16 Dec: big hero heading and taped cards only */
+html .hero h1{font-size:clamp(64px,8.6vw,136px)!important;line-height:.9!important;letter-spacing:-.06em!important}
+html .hero h1 em{font-style:italic;color:#C8233A;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 20' preserveAspectRatio='none'%3E%3Cpath d='M4 14C60 4 120 18 180 8S270 6 296 12' fill='none' stroke='%23FF6FA3' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E") left 96%/100% .22em no-repeat;padding-bottom:.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 html .project{position:relative}
 html .project:before{content:"";position:absolute;z-index:3;top:-12px;left:50%;width:96px;height:26px;background:#FF6FA3B3;transform:translateX(-50%) rotate(-4deg);box-shadow:0 1px 2px #2A141822;clip-path:polygon(3% 0,97% 8%,100% 92%,2% 100%,0 50%)}
 html .project:nth-child(even):before{transform:translateX(-50%) rotate(5deg);background:#FFD24DB3}
-html .about h2,html .contact h2{position:relative}
-html .about h2:after{content:"";position:absolute;right:4%;top:-30px;width:56px;height:52px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 52'%3E%3Cpath d='M28 47C10 35 3 25 5 15 7 6 18 3 28 13 37 2 49 6 51 15 53 26 45 36 28 47z' fill='%23FF6FA3' stroke='%232A1418' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M14 14c2-4 6-5 9-3' fill='none' stroke='%23FFE1EA' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;transform:rotate(10deg);animation:sticker-bob 4s ease-in-out infinite}
-html .contact h2:after{content:"";display:inline-block;width:64px;height:40px;margin-left:14px;vertical-align:middle;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 40'%3E%3Cpath d='M3 30c14-20 32-24 52-12M46 10l10 8-12 6' fill='none' stroke='%23C8233A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
-@keyframes sticker-bob{50%{transform:rotate(-6deg) translateY(-4px)}}
-html nav a:hover,html .contact-layout a:hover,html .hero-links a:hover{animation:link-wiggle .4s ease-in-out;display:inline-block}
-@keyframes link-wiggle{25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
-@media(max-width:700px){html .scribble-strip{margin-bottom:28px;padding:10px 0}html .project:before{width:70px;height:20px;top:-9px}html .about h2:after{width:40px;height:38px;top:-26px}html .contact h2:after{width:44px;height:28px}}
-@media(prefers-reduced-motion:reduce){html .scribble-track,html .about h2:after,html nav a:hover,html .contact-layout a:hover,html .hero-links a:hover{animation:none!important}}
-/* Hero wow pass, 16 Dec (character video untouched) */
-html .hero{position:relative}
-html .hero h1{font-size:clamp(64px,8.6vw,136px)!important;line-height:.9!important;letter-spacing:-.06em!important}
-html .hero h1 em{font-style:italic;color:#C8233A;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 20' preserveAspectRatio='none'%3E%3Cpath d='M4 14C60 4 120 18 180 8S270 6 296 12' fill='none' stroke='%23FF6FA3' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E") left 96%/100% .22em no-repeat;padding-bottom:.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-html .hero:before,html .hero:after{content:"";position:absolute;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 3c1 9 3 14 16 17-13 2-15 7-16 17-2-10-4-15-17-17 13-3 15-8 17-17z' fill='%23FF6FA3' stroke='%232A1418' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;animation:sticker-bob 5s ease-in-out infinite}
-html .hero:before{width:46px;height:46px;left:3%;top:8%}
-html .hero:after{width:30px;height:30px;left:46%;bottom:14%;animation-delay:-2s}
-html .character{position:relative;isolation:isolate}
-html .character:before{content:"";position:absolute;z-index:-1;inset:-6% -8% 4% -6%;background:#FF6FA3;border:2px solid #2A1418;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;transform:rotate(-6deg);box-shadow:10px 12px 0 #2A1418}
-html .character:after{content:"hi! move\A your mouse";white-space:pre;position:absolute;z-index:2;left:-34px;top:-26px;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;text-align:center;font:italic 600 14px/1.15 Georgia,serif;color:#2A1418;background:#FFD24D;border:2px solid #2A1418;box-shadow:3px 4px 0 #2A1418;transform:rotate(-14deg);animation:sticker-bob 4.5s ease-in-out infinite}
-html .logo{display:inline-block;transition:transform .5s}
-html .logo:hover{transform:rotate(-8deg) scale(1.08)}
-@media(max-width:700px){html .hero:before,html .hero:after{display:none}html .character:before{inset:-4%;box-shadow:6px 7px 0 #2A1418}html .character:after{left:-8px;top:-18px;width:74px;height:74px;font-size:12px}}
-@media(prefers-reduced-motion:reduce){html .hero:before,html .hero:after,html .character:after{animation:none!important}html .logo:hover{transform:none}}
+@media(max-width:700px){html .project:before{width:70px;height:20px;top:-9px}}
