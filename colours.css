@@ -74,3 +74,6 @@ html .desk-note{width:124px!important;min-height:112px!important;padding:16px 12
 html .desk-note>span:not(.note-pin){font-size:17px!important}
 html .desk-note small{font-size:6.5px!important}
 @media(max-width:700px){html .desk-notes{margin-top:22px!important;gap:14px!important}html .desk-note{width:112px!important;min-height:104px!important}}
+/* KeyLog card: soft pink-white behind the app screens, and pink tape in place of yellow (16 Dec) */
+html .project[data-project-id='keylog'] .project-image.phone-set,html .project:not([data-project-id='diddit']) .project-image.phone-set{background:#FFF5F8!important;border:1px solid #EBDDE2!important}
+html .project:nth-child(even):before{background:#FFB8CFB3!important}
