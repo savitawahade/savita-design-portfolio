@@ -67,11 +67,10 @@ html .project{position:relative}
 html .project:before{content:"";position:absolute;z-index:3;top:-12px;left:50%;width:96px;height:26px;background:#FF6FA3B3;transform:translateX(-50%) rotate(-4deg);box-shadow:0 1px 2px #2A141822;clip-path:polygon(3% 0,97% 8%,100% 92%,2% 100%,0 50%)}
 html .project:nth-child(even):before{transform:translateX(-50%) rotate(5deg);background:#FFD24DB3}
 @media(max-width:700px){html .project:before{width:70px;height:20px;top:-9px}}
-/* Studio notes: own row between the first screen and Work, never over the girl, cats or text (16 Dec) */
-html .notes-row{display:flex;justify-content:center;padding-block:8px 36px}
-html .desk-notes{position:relative!important;inset:auto!important;top:auto!important;bottom:auto!important;left:auto!important;display:flex!important;gap:20px!important;width:auto!important;margin:0!important;z-index:3}
+/* Studio notes: under the internships line in the intro column, never over the girl, cats or text (16 Dec) */
+html .desk-notes{position:relative!important;inset:auto!important;top:auto!important;bottom:auto!important;left:auto!important;display:flex!important;justify-content:flex-start;gap:18px!important;width:auto!important;margin:28px 0 0!important;z-index:3}
 html .desk-notes .note-two{position:relative!important;top:auto!important;left:auto!important}
 html .desk-note{width:124px!important;min-height:112px!important;padding:16px 12px 12px!important;gap:7px!important}
 html .desk-note>span:not(.note-pin){font-size:17px!important}
 html .desk-note small{font-size:6.5px!important}
-@media(max-width:700px){html .notes-row{padding-block:4px 28px}html .desk-note{width:112px!important;min-height:104px!important}}
+@media(max-width:700px){html .desk-notes{margin-top:22px!important;gap:14px!important}html .desk-note{width:112px!important;min-height:104px!important}}
