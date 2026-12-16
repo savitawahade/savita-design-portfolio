@@ -62,7 +62,7 @@ html ::selection{background:#FF6FA3;color:#2A1418}
 @media(prefers-reduced-motion:reduce){html .work-heading h2:after,html .work-heading:hover h2:after{transition:none;transform:rotate(12deg)}html .project:hover .project-image,html .project:nth-child(even):hover .project-image{transform:none!important}}
 /* Bolder pass, toned down 16 Dec: big hero heading and taped cards only */
 html .hero h1{font-size:clamp(64px,8.6vw,136px)!important;line-height:.9!important;letter-spacing:-.06em!important}
-html .hero h1 em{font-style:italic;color:#C8233A;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 20' preserveAspectRatio='none'%3E%3Cpath d='M4 14C60 4 120 18 180 8S270 6 296 12' fill='none' stroke='%23FF6FA3' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E") left 96%/100% .22em no-repeat;padding-bottom:.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html .hero h1 em{font-style:italic;color:#C8233A;background:none!important}
 html .project{position:relative}
 html .project:before{content:"";position:absolute;z-index:3;top:-12px;left:50%;width:96px;height:26px;background:#FF6FA3B3;transform:translateX(-50%) rotate(-4deg);box-shadow:0 1px 2px #2A141822;clip-path:polygon(3% 0,97% 8%,100% 92%,2% 100%,0 50%)}
 html .project:nth-child(even):before{transform:translateX(-50%) rotate(5deg);background:#FFD24DB3}
